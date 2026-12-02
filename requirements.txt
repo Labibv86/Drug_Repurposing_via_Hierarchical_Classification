@@ -1,0 +1,10 @@
+chembl_webresource_client
+rdkit
+xgboost
+shap
+scikit-learn
+pandas
+matplotlib
+seaborn
+numpy
+joblib
